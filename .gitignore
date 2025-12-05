@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+esp-now-game-prototype/node_modules/
+
+# Next.js build output
+.next/
+esp-now-game-prototype/.next/
+out/
+dist/
+build/
+
+# Logs and local env
+*.log
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
